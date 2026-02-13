@@ -1,0 +1,8 @@
+{
+  "name": "Copy of RoboTeacher 2. versiyon",
+  "description": "Yapay zeka destekli akıllı sınav hazırlık ve okul yönetim asistanı.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
